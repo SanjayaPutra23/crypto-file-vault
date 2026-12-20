@@ -1,3 +1,4 @@
 # Crypto File Vault - Dependencies
 cryptography
 pytest
+customtkinter
