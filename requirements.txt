@@ -1,0 +1,2 @@
+# Crypto File Vault - Dependencies
+# Add required packages here
